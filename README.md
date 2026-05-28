@@ -8,6 +8,18 @@ Libreria React per renderizzare un `TemplatePatternJsonConf` con dati offerta po
 npm install @retailtech/template-pattern-viewer
 ```
 
+## Storybook
+
+```bash
+npm run storybook
+```
+
+Build statica:
+
+```bash
+npm run build-storybook
+```
+
 ## Utilizzo
 
 ```tsx
@@ -52,3 +64,8 @@ Il componente usa larghezza `100%` del contenitore e calcola:
 
 - `gridSize = containerWidth / templatePattern.settings.numColumns`
 - `height = gridSize * templatePattern.settings.numRows`
+
+Sono disponibili dataset di esempio esportati:
+
+- `DEFAULT_TEMPLATE_PATTERN`
+- `DEFAULT_RENDER_DATA`
